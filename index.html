@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PodCast Hub - Content Creation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-[#0f0f11] text-[#f5f5f7] font-sans antialiased">
+
+    <!-- ===================================== -->
+    <!-- SECTION 1: Navigation Bar (Navbar) -->
+    <!-- Concepts: flex, justify-between, p-4, shadow, fixed, z-index, hover -->
+    <!-- ===================================== -->
+    <nav class="bg-[#16161a] shadow-lg fixed w-full z-50 top-0 border-b border-[#24242b]">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <span class="text-3xl font-bold text-orange-500 tracking-tight">PodCast Hub</span>
+                    <span class="bg-orange-500/10 text-orange-400 text-xs px-2.5 py-0.5 rounded-full font-medium">Content Creation</span>
+                </div>
+
+                <!-- Menu Items - hidden on mobile -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-300 hover:text-orange-500 transition font-medium">Home</a>
+                    <a href="#" class="text-gray-300 hover:text-orange-500 transition font-medium">Shows</a>
+                    <a href="#" class="text-gray-300 hover:text-orange-500 transition font-medium">Episodes</a>
+                    <a href="#" class="text-gray-300 hover:text-orange-500 transition font-medium">Team</a>
+                    <a href="#" class="text-gray-300 hover:text-orange-500 transition font-medium">Contact Us</a>
+                </div>
+
+                <!-- CTA Button -->
+                <div>
+                    <button class="bg-orange-500 text-black px-6 py-2 rounded-xl hover:bg-orange-600 transition shadow-md hover:shadow-xl font-semibold text-sm">
+                        Listen Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Padding top to prevent content from hiding under the navbar -->
+    <div class="pt-16"></div>
+
+    <!-- ===================================== -->
+    <!-- SECTION 2: Hero Section -->
+    <!-- Concepts: min-h-screen, bg-gradient, flex, items-center, text-6xl, p-8, shadow-2xl, rounded-3xl, space-y -->
+    <!-- ===================================== -->
+    <section class="min-h-screen bg-gradient-to-br from-[#0f0f11] via-[#16161a] to-orange-950/20 flex items-center">
+        <div class="container mx-auto px-5 py-12">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                
+                <!-- The text -->
+                <div class="flex-1 space-y-6">
+                    <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">
+                        Bringing You Stories & <span class="text-orange-500">Valuable Content</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-400 leading-relaxed max-w-2xl">
+                        Welcome to our channel, we talk about coding, tech life, and cool developer stories in a very simple style.
+                    </p>
+                    
+                    <!-- Features in the hero -->
+                    <div class="flex flex-wrap gap-6 pt-2">
+                        <div class="flex items-center gap-3">
+                            <div class="w-5 h-5 bg-orange-500 rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-black text-[10px]"></i>
+                            </div>
+                            <span class="text-gray-300 font-medium text-sm">Weekly Episodes</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-5 h-5 bg-orange-500 rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-black text-[10px]"></i>
+                            </div>
+                            <span class="text-gray-300 font-medium text-sm">+100k Listeners</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-5 h-5 bg-orange-500 rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-black text-[10px]"></i>
+                            </div>
+                            <span class="text-gray-300 font-medium text-sm">Amazing Guests</span>
+                        </div>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <button class="bg-orange-500 text-black px-8 py-3.5 rounded-2xl text-base font-bold hover:bg-orange-600 transition shadow-lg hover:shadow-2xl">
+                            Start Listening Now
+                        </button>
+                        <button class="border-2 border-zinc-700 text-gray-300 px-6 py-3.5 rounded-2xl text-base font-bold hover:border-orange-500 hover:text-orange-500 transition flex items-center gap-2">
+                            <i class="fas fa-play text-sm"></i>
+                            Watch Intro
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The image container -->
+                <div class="flex-1 relative w-full max-w-xl lg:max-w-none">
+                    <div class="w-full h-96 bg-gradient-to-br from-orange-500 to-red-600 rounded-3xl shadow-2xl overflow-hidden relative">
+                        <!-- Animated elements (absolute) -->
+                        <div class="absolute top-10 right-10 w-20 h-20 bg-white/20 rounded-full backdrop-blur"></div>
+                        <div class="absolute bottom-10 left-10 w-28 h-28 bg-white/20 rounded-full backdrop-blur"></div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fas fa-microphone text-7xl text-white/40 animate-pulse"></i>
+                        </div>
+                    </div>
+                    
+                    <!-- Small card over the image (absolute) -->
+                    <div class="absolute -bottom-6 -left-4 bg-[#16161a] p-4 rounded-2xl shadow-xl border border-[#24242b]">
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-headphones text-orange-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400 font-medium uppercase tracking-wider">Rating</p>
+                                <p class="text-2xl font-black text-white">4.9 / 5</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- SECTION 3: Services Section -->
+    <!-- Concepts: grid, grid-cols-3, gap-8, p-8, border, rounded-2xl, hover:shadow-2xl, transition, text-center -->
+    <!-- ===================================== -->
+    <section class="py-24 bg-[#16161a]/40">
+        <div class="container mx-auto px-4">
+            <!-- Section title -->
+            <div class="text-center mb-16 space-y-3">
+                <h2 class="text-3xl md:text-4xl font-bold text-white tracking-tight">Our Content Formats</h2>
+                <p class="text-lg text-gray-400 max-w-xl mx-auto">
+                    We deliver high-quality content tailored perfectly to your daily routine.
+                </p>
+                <div class="w-20 h-1 bg-orange-500 mx-auto rounded-full"></div>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Format 1 -->
+                <div class="bg-[#16161a] p-8 rounded-2xl border border-[#24242b] hover:border-orange-500 hover:shadow-2xl transition group duration-300">
+                    <div class="w-14 h-14 bg-orange-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-orange-600 transition duration-300">
+                        <i class="fas fa-volume-up text-2xl text-orange-600 group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Audio Podcast Episodes</h3>
+                    <p class="text-gray-400 mb-5 text-sm leading-relaxed">
+                        Full-length audio episodes perfect for your daily commute or workout sessions, covering trending topics.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500 text-xs"></i>
+                            <span>High-Quality Audio Output</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500 text-xs"></i>
+                            <span>Available on Spotify & Apple</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500 text-xs"></i>
+                            <span>Offline Direct Downloads</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Format 2 -->
+                <div class="bg-[#16161a] p-8 rounded-2xl border border-[#24242b] hover:border-orange-500 hover:shadow-2xl transition group duration-300">
+                    <div class="w-14 h-14 bg-orange-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-orange-600 transition duration-300">
+                        <i class="fas fa-video text-2xl text-orange-600 group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Short Reels & Highlights</h3>
+                    <p class="text-gray-400 mb-5 text-sm leading-relaxed">
+                        Engaging Reels and Shorts summarizing key insights and valuable lessons in less than a minute.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500 text-xs"></i>
+                            <span>Quick, Insightful Summaries</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500 text-xs"></i>
+                            <span>HD Video Resolution</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500 text-xs"></i>
+                            <span>Funny Behind-the-Scenes Cuts</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Format 3 -->
+                <div class="bg-[#16161a] p-8 rounded-2xl border border-[#24242b] hover:border-orange-500 hover:shadow-2xl transition group duration-300">
+                    <div class="w-14 h-14 bg-orange-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-orange-600 transition duration-300">
+                        <i class="fas fa-envelope-open-text text-2xl text-orange-600 group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Weekly Newsletter</h3>
+                    <p class="text-gray-400 mb-5 text-sm leading-relaxed">
+                        We organize all links, books, and tools mentioned in the episodes and deliver them right to your inbox.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500 text-xs"></i>
+                            <span>Free Extra Learning Resources</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500 text-xs"></i>
+                            <span>Exclusive Subscriber Tips</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500 text-xs"></i>
+                            <span>Completely Ad-Free Updates</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- SECTION 4: Stats Section -->
+    <!-- Concepts: bg-gradient, flex, justify-around, p-12, text-white, shadow-inner, backdrop-blur -->
+    <!-- ===================================== -->
+    <section class="py-20 bg-gradient-to-r from-orange-600 to-red-600 relative overflow-hidden">
+        <!-- Background elements -->
+        <div class="absolute top-0 left-0 w-64 h-64 bg-white/10 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-white/10 rounded-full translate-x-1/2 translate-y-1/2"></div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="flex flex-wrap justify-around gap-8">
+                <!-- stat 1 -->
+                <div class="text-center">
+                    <div class="text-5xl font-black text-white mb-1">+150</div>
+                    <div class="text-orange-100 text-sm font-medium">Published Episodes</div>
+                </div>
+                <!-- stat 2 -->
+                <div class="text-center">
+                    <div class="text-5xl font-black text-white mb-1">+50</div>
+                    <div class="text-orange-100 text-sm font-medium">Special Guests</div>
+                </div>
+                <!-- stat 3 -->
+                <div class="text-center">
+                    <div class="text-5xl font-black text-white mb-1">+2M</div>
+                    <div class="text-orange-100 text-sm font-medium">Downloads & Plays</div>
+                </div>
+                <!-- stat 4 -->
+                <div class="text-center">
+                    <div class="text-5xl font-black text-white mb-1">+3</div>
+                    <div class="text-orange-100 text-sm font-medium">Years On Air</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- SECTION 5: Team Section -->
+    <!-- Concepts: flex, gap-6, rounded-full, object-cover, shadow-xl, relative, overflow-hidden, social icons -->
+    <!-- ===================================== -->
+    <section class="py-24 bg-[#0f0f11]">
+        <div class="container mx-auto px-4">
+            <!-- Section title -->
+            <div class="text-center mb-16 space-y-2">
+                <h2 class="text-3xl md:text-4xl font-bold text-white tracking-tight">The Creators & Crew</h2>
+                <p class="text-lg text-gray-400">The passionate team working behind the microphones and cameras.</p>
+            </div>
+
+            <!-- Team Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Member 1 -->
+                <div class="bg-[#16161a] rounded-2xl shadow-lg overflow-hidden group hover:shadow-2xl transition duration-300 border border-[#24242b]">
+                    <div class="relative h-60 overflow-hidden">
+                        <div class="w-full h-full bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center text-7xl text-white">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <!-- Social Overlay (appears on hover) -->
+                        <div class="absolute inset-0 bg-orange-600/90 flex items-center justify-center gap-3 opacity-0 group-hover:opacity-100 transition duration-300">
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-gray-200 transition">
+                                <i class="fab fa-facebook-f text-sm"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-gray-200 transition">
+                                <i class="fab fa-twitter text-sm"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-gray-200 transition">
+                                <i class="fab fa-linkedin-in text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-lg font-bold text-white">Assem Ahmed</h3>
+                        <p class="text-orange-500 text-sm font-medium mb-3">Main Host</p>
+                        <p class="text-gray-400 text-xs leading-relaxed">Passionate about hosting debates and breaking down complex concepts.</p>
+                    </div>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="bg-[#16161a] rounded-2xl shadow-lg overflow-hidden group hover:shadow-2xl transition duration-300 border border-[#24242b]">
+                    <div class="relative h-60 overflow-hidden">
+                        <div class="w-full h-full bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center text-7xl text-white">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="absolute inset-0 bg-orange-600/90 flex items-center justify-center gap-3 opacity-0 group-hover:opacity-100 transition duration-300">
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-gray-200 transition">
+                                <i class="fab fa-facebook-f text-sm"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-gray-200 transition">
+                                <i class="fab fa-twitter text-sm"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-gray-200 transition">
+                                <i class="fab fa-linkedin-in text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-lg font-bold text-white">Fatma Mohamed </h3>
+                        <p class="text-orange-500 text-sm font-medium mb-3">Content Researcher</p>
+                        <p class="text-gray-400 text-xs leading-relaxed">The mastermind behind deeply researched topics and interview questions.</p>
+                    </div>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="bg-[#16161a] rounded-2xl shadow-lg overflow-hidden group hover:shadow-2xl transition duration-300 border border-[#24242b]">
+                    <div class="relative h-60 overflow-hidden">
+                        <div class="w-full h-full bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center text-7xl text-white">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="absolute inset-0 bg-orange-600/90 flex items-center justify-center gap-3 opacity-0 group-hover:opacity-100 transition duration-300">
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-gray-200 transition">
+                                <i class="fab fa-facebook-f text-sm"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-gray-200 transition">
+                                <i class="fab fa-twitter text-sm"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-gray-200 transition">
+                                <i class="fab fa-linkedin-in text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-lg font-bold text-white">Ahmed Naser</h3>
+                        <p class="text-orange-500 text-sm font-medium mb-3">Audio Engineer</p>
+                        <p class="text-gray-400 text-xs leading-relaxed">Responsible for crystal clear sound mixing and polishing the voice outputs.</p>
+                    </div>
+                </div>
+
+                <!-- Member 4 -->
+                <div class="bg-[#16161a] rounded-2xl shadow-lg overflow-hidden group hover:shadow-2xl transition duration-300 border border-[#24242b]">
+                    <div class="relative h-60 overflow-hidden">
+                        <div class="w-full h-full bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center text-7xl text-white">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="absolute inset-0 bg-orange-600/90 flex items-center justify-center gap-3 opacity-0 group-hover:opacity-100 transition duration-300">
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-gray-200 transition">
+                                <i class="fab fa-facebook-f text-sm"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-gray-200 transition">
+                                <i class="fab fa-twitter text-sm"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-gray-200 transition">
+                                <i class="fab fa-linkedin-in text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-lg font-bold text-white">Noura Khaled</h3>
+                        <p class="text-orange-500 text-sm font-medium mb-3">Video Editor</p>
+                        <p class="text-gray-400 text-xs leading-relaxed">Turns long hours of recordings into viral, fast-paced video highlights.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- SECTION 6: Contact & Footer -->
+    <!-- Concepts: grid, grid-cols-2, form inputs, focus:ring, placeholder, border, rounded-lg, footer links -->
+    <!-- ===================================== -->
+    <footer class="bg-[#0b0b0d] text-white border-t border-[#16161a]">
+        <!-- Contact Section -->
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Contact Form -->
+                <div class="bg-[#0f0f11] p-8 rounded-3xl border border-[#16161a]">
+                    <h3 class="text-xl font-bold mb-6 text-white">Get in Touch / Suggest a Guest</h3>
+                    <form class="space-y-5">
+                        <div>
+                            <input type="text" placeholder="Full Name" 
+                                   class="w-full p-4 bg-[#16161a] border border-[#24242b] rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-orange-500 transition">
+                        </div>
+                        <div>
+                            <input type="email" placeholder="Email Address" 
+                                   class="w-full p-4 bg-[#16161a] border border-[#24242b] rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-orange-500 transition">
+                        </div>
+                        <div>
+                            <textarea rows="4" placeholder="Your message or suggestion..."
+                                      class="w-full p-4 bg-[#16161a] border border-[#24242b] rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-orange-500 transition"></textarea>
+                        </div>
+                        <button class="w-full bg-orange-500 text-black py-4 rounded-lg font-bold hover:bg-orange-600 transition duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info & Map -->
+                <div class="space-y-8">
+                    <h3 class="text-xl font-bold text-white">Contact Information</h3>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-orange-500/10 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-map-marker-alt text-orange-500 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-500 text-xs font-medium uppercase tracking-wider">Content Creator Location</p>
+                                <p class="font-semibold text-white">Sohag, Egypt</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-orange-500/10 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-phone text-orange-500 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-500 text-xs font-medium uppercase tracking-wider">Phone Number</p>
+                                <p class="font-semibold text-white">+20 1127024480</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-orange-500/10 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-envelope text-orange-500 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-500 text-xs font-medium uppercase tracking-wider">Email Address</p>
+                                <p class="font-semibold text-white">assem5866@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div class="h-44 bg-[#0f0f11] rounded-2xl overflow-hidden border border-[#16161a]">
+                        <div class="w-full h-full bg-gradient-to-br from-[#16161a] to-[#24242b]/30 flex items-center justify-center text-gray-500">
+                            <i class="fas fa-map text-3xl opacity-40"></i>
+                            <span class="ml-2 text-xs text-gray-400 font-medium">Creator Map - Sohag</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="border-t border-[#16161a] bg-[#0b0b0d]">
+            <div class="container mx-auto px-4 py-6">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <div class="text-gray-500 text-xs">
+                        &copy; 2026 PodCast Hub. All rights reserved.
+                    </div>
+                    <div class="flex gap-6">
+                        <a href="#" class="text-gray-500 hover:text-white transition">
+                            <i class="fab fa-facebook-f text-lg"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-white transition">
+                            <i class="fab fa-twitter text-lg"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-white transition">
+                            <i class="fab fa-linkedin-in text-lg"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-white transition">
+                            <i class="fab fa-instagram text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
